@@ -1,0 +1,6 @@
+{
+  "name": "Kesir Ustası - Eğlenceli Kesir Oyunu",
+  "description": "Evde ve okulda kesirleri pizza dilimleri, çikolata barları, terazi ve eğlenceli mini oyunlarla öğreten interaktif matematik oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
